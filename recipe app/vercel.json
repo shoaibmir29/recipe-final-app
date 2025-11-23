@@ -1,0 +1,15 @@
+{
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
+```
+
+### **3. Project Structure:**
+```
+your-project/
+├── index.html
+└── vercel.json
